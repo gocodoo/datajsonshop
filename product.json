@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "category":"T-Shirt",
+    "title": "JavaScript for Beginners",
+    "duration": "3 months",
+    "price": 69,
+    "rating": 4.5,
+    "image": "/images/shirt.jpg"
+  },
+  {
+    "id": 2,
+    "category":"T-Shirt",
+    "title": "Advanced Python Programming",
+    "duration": "4 months",
+    "price": 99,
+    "rating": 4.8,
+    "image": "/images/shirt1.jpg"
+  },
+  {
+    "id": 3,
+    "category":"T-Shirt",
+    "title": "Full Stack Web Development",
+    "duration": "6 months",
+    "price": 149,
+    "rating": 4.6,
+    "image": "/images/shirt2.jpg"
+  },
+  {
+    "id": 4,
+    "category":"T-Shirt",
+    "title": "UI/UX Design Essentials",
+    "duration": "2 months",
+    "price": 59,
+    "rating": 4.3,
+    "image": "/images/shirt3.jpg"
+  },
+  {
+    "id": 5,
+    "category":"Jean",
+    "title": "React & Redux Bootcamp",
+    "duration": "3 months",
+    "price": 89,
+    "rating": 4.7,
+    "image": "/images/jean.jpg"
+  },
+  {
+    "id": 6,
+    "category":"Jean",
+    "title": "Data Structures in C++",
+    "duration": "3 months",
+    "price": 79,
+    "rating": 4.2,
+    "image": "/images/jean1.jpg"
+  },
+  {
+    "id": 7,
+    "category":"Jean",
+    "title": "Machine Learning Basics",
+    "duration": "4 months",
+    "price": 109,
+    "rating": 4.9,
+    "image": "/images/jean2.jpg"
+  },
+  {
+    "id": 8,
+    "category":"Jean",
+    "title": "Android App Development",
+    "duration": "3 months",
+    "price": 85,
+    "rating": 4.4,
+    "image": "/images/jean3.jpg"
+  },
+  {
+    "id": 9,
+    "category":"suit",
+    "title": "Digital Marketing Masterclass",
+    "duration": "2 months",
+    "price": 65,
+    "rating": 4.1,
+    "image": "/images/suit.jpg"
+  },
+  {
+    "id": 10,
+    "category":"suit",
+    "title": "Cybersecurity Fundamentals",
+    "duration": "3 months",
+    "price": 95,
+    "rating": 4.6,
+    "image": "/images/suit1.jpg"
+  },
+  {
+    "id": 11,
+    "category":"suit",
+    "title": "Cybersecurity Fundamentals",
+    "duration": "3 months",
+    "price": 95,
+    "rating": 4.6,
+    "image": "/images/suit2.jpg"
+  },
+  {
+    "id": 12,
+    "category":"suit",
+    "title": "Cybersecurity Fundamentals",
+    "duration": "3 months",
+    "price": 95,
+    "rating": 4.6,
+    "image": "/images/suit3.jpg"
+  }
+]
